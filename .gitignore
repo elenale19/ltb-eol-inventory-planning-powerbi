@@ -3,3 +3,18 @@
 ~$*.xlsx
 Thumbs.db
 .DS_Store
+
+# Keep editable project and model sources out of the public portfolio
+*.pbip
+*.pbix
+*.pbit
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+*.Report/
+*.SemanticModel/
+*.tmdl
+*.dax
+*.pq
+*.m

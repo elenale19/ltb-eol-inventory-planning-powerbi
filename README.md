@@ -138,16 +138,7 @@ The report has four decision views. The screenshots below are taken from the act
 
 ![EL-102 supply timing example](screenshots/06_EL102_Shortage.png)
 
-The editable [Excel input workbook](Inventory_Planning_Input.xlsx) contains the calculation explanations in the **Logic** worksheet.
-
-Refresh test: change EL-101 opening SOH from 9,800 to 10,800 in the input workbook, save and refresh. With other inputs unchanged, the expected recommended LTB falls from 16,000 to 15,000. Restore the original workbook after demonstrating.
-
-## How to run locally
-
-1. Download or clone the complete project, including the `.Report` and `.SemanticModel` directories alongside the `.pbip` file. Power BI Desktop for Windows is required.
-2. Keep the Excel workbook available locally. In Power Query, set `InputWorkbookPath` to its actual location (the original sample defaults to `C:\LTB_EOL_V3\Inventory_Planning_Input.xlsx`).
-3. Open the `.pbip` in Power BI Desktop and refresh. Confirm Base demand / Base plan results against the table above.
-4. Update the Excel inputs, save, close the workbook and refresh again. When extending EOL, supply all additional weekly data. Preserve the Frozen Baseline.
+The editable input workbook, native Power BI working files, DAX measures and Power Query source code are not included in this public portfolio. A technical walkthrough is available upon request.
 
 ## Assumptions and limitations
 
@@ -167,4 +158,4 @@ The model is showcased through actual Power BI Desktop screenshots. No live Powe
 
 ## Publication status
 
-The latest signed screenshots, editable workbook and PBIP entry file are included. The PBIP entry file points to `EOL Inventory.Report`; the corresponding signed `.Report` and `.SemanticModel` directories have not yet been supplied, so the complete edited native project cannot be opened from this repository alone. All results are simulated, not realised company savings.
+This repository showcases the report through the signed Power BI Desktop screenshots and documented simulated results. Editable working files are not distributed with the portfolio. All results are simulated, not realised company savings.

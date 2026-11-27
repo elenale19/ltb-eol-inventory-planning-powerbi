@@ -4,7 +4,7 @@
 
 A refresh-driven inventory planning prototype for discontinued products. It evaluates final purchase quantities, remaining demand coverage, receipt timing, stock depletion and financial exposure at end of life (EOL). Phase-in and replacement products are outside the scope.
 
-<!-- Add your actual Portfolio Overview screenshot here, for example: ![Portfolio Overview](screenshots/01-portfolio-overview.png) -->
+![Portfolio Overview — signed Power BI screenshot](screenshots/01_Overview.png)
 
 ## Project overview
 
@@ -115,7 +115,7 @@ Under Base demand, the modeled Base plan reduces terminal backlog by 59,420 unit
 
 ## Model demonstration
 
-The report has four decision views. Add screenshots from the final saved Power BI project to document the actual layout.
+The report has four decision views. The screenshots below are taken from the actual Power BI Desktop report; the four main views use the latest signed version.
 
 | View | How to demonstrate |
 |---|---|
@@ -123,6 +123,22 @@ The report has four decision views. Add screenshots from the final saved Power B
 | Last-Time Buy | Select EL-102; compare the no-buy and proposed-buy balances and investigate W04 backlog. |
 | Inventory Run-Down | Select EL-109 to investigate terminal backlog or EL-111 to investigate excess. |
 | SKU Detail | Inspect weekly demand, receipts, net balance, physical inventory, backlog and required stock. |
+
+### Power BI Desktop report screenshots
+
+![Last-Time Buy](screenshots/02_Last_Time_Buy.png)
+
+![Inventory Run-Down](screenshots/03_Inventory_Run_Down.png)
+
+![SKU Detail](screenshots/04_SKU_Detail.png)
+
+### Model architecture and supporting example
+
+![Model architecture](screenshots/05_Model_Architecture.png)
+
+![EL-102 supply timing example](screenshots/06_EL102_Shortage.png)
+
+The editable [Excel input workbook](Inventory_Planning_Input.xlsx) contains the calculation explanations in the **Logic** worksheet.
 
 Refresh test: change EL-101 opening SOH from 9,800 to 10,800 in the input workbook, save and refresh. With other inputs unchanged, the expected recommended LTB falls from 16,000 to 15,000. Restore the original workbook after demonstrating.
 
@@ -147,8 +163,8 @@ Excel · Power Query (M) · Power BI Desktop · DAX · PBIP · Git / GitHub
 
 ## Native Power BI demonstration
 
-The portfolio demonstration is intended to embed the actual Power BI report using Power BI Service's Publish to web feature. The public Power BI link is pending publication and verification. The HTML companion is not the portfolio's official interactive report.
+The model is showcased through actual Power BI Desktop screenshots. No live Power BI Service embed is available. The HTML companion is not used as the portfolio demonstration.
 
 ## Publication status
 
-Documentation is published. The complete edited native PBIP project and Excel input workbook are to be added separately. Native Power BI refresh and public embed must be verified before advertising the live report. All figures represent simulated results, not realized company savings.
+The latest signed screenshots, editable workbook and PBIP entry file are included. The PBIP entry file points to `EOL Inventory.Report`; the corresponding signed `.Report` and `.SemanticModel` directories have not yet been supplied, so the complete edited native project cannot be opened from this repository alone. All results are simulated, not realised company savings.

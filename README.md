@@ -145,10 +145,10 @@ Refresh test: change EL-101 opening SOH from 9,800 to 10,800 in the input workbo
 
 Excel · Power Query (M) · Power BI Desktop · DAX · PBIP · Git / GitHub
 
-## Interactive browser demonstration
+## Native Power BI demonstration
 
-[Open the interactive dashboard (GitHub Pages)](https://elenale19.github.io/ltb-eol-inventory-planning-powerbi/) — available once Pages is enabled in repository Settings. The browser companion uses fixed synthetic sample results with the edited Netherlands distribution-centre labels. It is not a live Power BI report and does not refresh from Excel.
+The portfolio demonstration is intended to embed the actual Power BI report using Power BI Service's Publish to web feature. The public Power BI link is pending publication and verification. The HTML companion is not the portfolio's official interactive report.
 
 ## Publication status
 
-Documentation and browser demonstration are published first; the complete PBIP project and Excel input workbook are to be added separately. The original V3 report is the technical reference; later visual edits cannot be reconstructed from a standalone PBIP entry file. Native Power BI refresh must be verified in Power BI Desktop. All figures represent simulated results, not realized company savings.
+Documentation is published. The complete edited native PBIP project and Excel input workbook are to be added separately. Native Power BI refresh and public embed must be verified before advertising the live report. All figures represent simulated results, not realized company savings.
